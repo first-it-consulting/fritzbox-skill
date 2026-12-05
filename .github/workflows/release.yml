@@ -68,7 +68,7 @@ jobs:
         } >> $GITHUB_OUTPUT
 
     - name: Create GitHub Release
-      uses: softprops/action-gh-release@v2
+      uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3
       with:
         name: v${{ steps.get_version.outputs.version }}
         body: ${{ steps.release_notes.outputs.notes }}
